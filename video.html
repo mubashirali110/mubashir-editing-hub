@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Editing Academy</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            background-color: #000;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* Welcome Screen */
+        #welcome-screen {
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 { font-size: 2rem; margin-bottom: 10px; }
+        
+        .start-btn {
+            background-color: #ff0000;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(255,0,0,0.3);
+        }
+
+        /* Tutorial Section - Hidden by default */
+        #tutorial-section {
+            display: none;
+            width: 100%;
+            padding: 15px;
+            overflow-y: auto;
+        }
+
+        .card {
+            background: #111;
+            border: 1px solid #333;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            padding: 10px;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 8px;
+            background: #222;
+        }
+
+        h3 { color: #ff0000; margin: 10px 0 5px 0; font-size: 1.1rem; }
+        p { font-size: 0.9rem; color: #ccc; margin: 0 0 10px 0; }
+
+    </style>
+</head>
+<body>
+
+    <div id="welcome-screen">
+        <h1>Learn Editing</h1>
+        <p>Short tutorials for quick learning</p>
+        <button class="start-btn" onclick="openTutorials()">Start Learning</button>
+    </div>
+
+    <div id="tutorial-section">
+        
+        <div class="card">
+            <h3>1. Split Video</h3>
+            <video controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+            <p>Seekhein clip ko do hisson mein kaise kaat-te hain.</p>
+        </div>
+
+        <div class="card">
+            <h3>2. Trim Video</h3>
+            <video controls>
+                <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+            </video>
+            <p>Faltu part ko shuru ya aakhir se remove karein.</p>
+        </div>
+
+        <div class="card">
+            <h3>3. Animation set karein</h3>
+            <video controls>
+                <source src="https://vjs.zencdn.net/v/oceans.mp4" type="video/mp4">
+            </video>
+            <p>Clips mein smooth transitions aur movement daalein.</p>
+        </div>
+
+    </div>
+
+    <script>
+        function openTutorials() {
+            // Screen change karne ka logic
+            document.getElementById('welcome-screen').style.display = 'none';
+            document.getElementById('tutorial-section').style.display = 'block';
+            window.scrollTo(0,0);
+        }
+    </script>
+</body>
+</html>
